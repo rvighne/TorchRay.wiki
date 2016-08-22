@@ -10,12 +10,12 @@ Returns a new `Vector` object with the given `x` and `y` values.
 ## x
     vec.x -> Number
 
-The horizontal component of the vector (a.k.a. the "run"). You may modify it directly.
+The horizontal component of the vector (a.k.a. the "run"). May be modified directly.
 
 ## y
     vec.y -> Number
 
-The vertical component of the vector (a.k.a. the "rise"). You may modify it directly.
+The vertical component of the vector (a.k.a. the "rise"). May be modified directly.
 
 # Methods
 
