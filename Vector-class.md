@@ -8,12 +8,14 @@ Returns a new `Vector` object with the given `x` and `y` values.
 # Properties
 
 ## x
+    vec.x -> Number
 
-The horizontal component of the vector (a.k.a. the "run"). You may modify it directly as long as it remains a Number.
+The horizontal component of the vector (a.k.a. the "run"). You may modify it directly.
 
 ## y
+    vec.y -> Number
 
-The vertical component of the vector (a.k.a. the "rise"). You may modify it directly as long as it remains a Number.
+The vertical component of the vector (a.k.a. the "rise"). You may modify it directly.
 
 # Methods
 
