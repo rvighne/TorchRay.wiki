@@ -7,7 +7,7 @@ Finally, the RGB values of each pixel represent the basic color of the wall, and
 # Constructor
     let map = new SceneMap(ImageData imgData)
 
-Returns a new `SceneMap` object with the given `imgData`. However, for convenience, the recommended method for constructing a `SceneMap` is through the [`fromImage` static method](#fromImage).
+Returns a new `SceneMap` object with the given `imgData`. However, for convenience, the recommended method for constructing a `SceneMap` is through the [`fromImage` static method](#fromimage).
 
 # Methods
 
@@ -19,7 +19,7 @@ Returns `true` if the map position specified by the `x` and `y` properties of `p
 ## colorAt
     map.colorAt(Vector pos) -> Color
 
-Returns the color of the wall at the map position specified by the `x` and `y` properties of `pos`. This only has meaning if there is actually a wall at that position; see the [`isWall` method](#isWall). Also note that the actual appearance of the wall may be different based on renderer effects such as lighting, shading, textures, etc.
+Returns the color of the wall at the map position specified by the `x` and `y` properties of `pos`. This only has meaning if there is actually a wall at that position; see the [`isWall` method](#iswall). Also note that the actual appearance of the wall may be different based on renderer effects such as lighting, shading, textures, etc.
 
 ## within
     map.within(Vector pos) -> Boolean
