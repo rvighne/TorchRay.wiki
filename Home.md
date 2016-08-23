@@ -4,6 +4,6 @@ Welcome to the TorchRay wiki! This is the home of documentation and tutorials fo
 
 * [[Vector class]]
 * [[Color class]]
-* [[Player class]]
 * [[SceneMap class]]
+* [[Player class]]
 * [[Renderer class]]
